@@ -1,0 +1,8 @@
+date,weekday,model_forecast,range_80pct,seasonal_naive,baseline_copies
+2026-12-01,Tue,2809,"1,946 to 3,819",2417,Tue 24 Nov
+2026-12-02,Wed,2694,"1,867 to 3,664",1577,Wed 25 Nov
+2026-12-03,Thu,2606,"1,806 to 3,543",765,Thu 26 Nov
+2026-12-04,Fri,2088,"1,447 to 2,839",1047,Fri 27 Nov
+2026-12-05,Sat,1567,"1,086 to 2,131",1987,Sat 28 Nov
+2026-12-06,Sun,1380,"956 to 1,877",1202,Sun 29 Nov
+2026-12-07,Mon,2210,"1,532 to 3,005",1777,Mon 30 Nov
